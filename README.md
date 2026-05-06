@@ -1,6 +1,8 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/2acq7Syj)
 # Angry Sledgehammer
 
+Play the Demo Here: 
+
 ---
 
 ## Group Members
@@ -85,6 +87,10 @@ If the player reaches the goal they win!
 ### After
 ![After Screenshot](screenshots/after.png)
 *Caption: The player has used the sledgehammer to move on the blocks.*
+
+### Mechanics and UI
+![After Screenshot](screenshots/milestone-2.png)
+*Caption: The player smashes an enemy with the sledgehammer and has 3 health points in the UI at bottom left*
 
 ---
 
