@@ -89,8 +89,11 @@ If the player reaches the goal they win!
 *Caption: The player has used the sledgehammer to move on the blocks.*
 
 ### Mechanics and UI
-![After Screenshot](screenshots/milestone-2.png)
+![Mechanic Screenshot](screenshots/milestone-2.png)
 *Caption: The player smashes an enemy with the sledgehammer and has 3 health points in the UI at bottom left*
+
+![Mechanic Screenshot](screenshots/milestone-3.png)
+*Caption: Arrow shows where the goal is.*
 
 ---
 
