@@ -11,11 +11,20 @@ public class GoalArrow : MonoBehaviour
         // Initialize
         goalPoint = FindAnyObjectByType<GoalPoint>();
         image = GetComponent<Image>();
+
+        if (goalPoint == null) image.enabled = false;
     }
 
     // Update is called once per frame
     void Update()
     {
+        // If there is no goal in this level don't show the arrow
+        if (goalPoint == null)
+        {
+             image.enabled = false;
+             return;
+        }
+        
         // Check to see if the goal is off screen
         var targetScreenPos = Camera.main.WorldToScreenPoint(goalPoint.transform.position);
         var isBehind = targetScreenPos.z < 0;
